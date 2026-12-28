@@ -3,39 +3,54 @@
     "description": "Isotope Sherlock bundle for Contao Open Source CMS",
     "type": "contao-bundle",
     "license": "LGPL-3.0-or-later",
-    "website" : "https://www.webexmachina.fr/",
+    "homepage": "https://www.webexmachina.fr/",
     "authors": [
         {
             "name": "Web ex Machina",
             "homepage": "https://www.webexmachina.fr",
-            "role":"Developer"
+            "role": "Developer"
         }
     ],
-    "support":{
-        "issues":"https://github.com/webexmachina/contao-isotope-sherlock-bundle/issues",
-        "source":"https://github.com/webexmachina/contao-isotope-sherlock-bundle"
+    "support": {
+        "issues": "https://github.com/webexmachina/contao-isotope-sherlock-bundle/issues",
+        "source": "https://github.com/webexmachina/contao-isotope-sherlock-bundle"
     },
     "require": {
-        "php": "^7.4 || ^8.0",
-        "contao/core-bundle": "^4.9",
-        "isotope/isotope-core": "^2.6",
-        "plenta/contao-encryption": "^2.0"
+        "php": "^8.3",
+        "contao/core-bundle": "^5.7",
+        "isotope/isotope-core": "^3.0",
+        "plenta/contao-encryption": "^3.1",
+        "symfony/http-foundation": "^7.4",
+        "symfony/routing": "^7.4"
     },
-    "autoload":{
+    "require-dev": {
+        "contao/manager-plugin": "^2.13",
+        "phpunit/phpunit": "^11.5"
+    },
+    "conflict": {
+        "contao/manager-plugin": "<2.13"
+    },
+    "autoload": {
         "psr-4": {
             "ContaoIsotopeSherlockBundle\\": "src/"
-        },
-        "classmap": [
-            "src/Resources/contao/"
-        ],
-        "exclude-from-classmap": [
-            "src/Resources/contao/config/",
-            "src/Resources/contao/dca/",
-            "src/Resources/contao/languages/",
-            "src/Resources/contao/templates/"
-        ]
+        }
     },
-    "extra":{
+    "autoload-dev": {
+        "psr-4": {
+            "ContaoIsotopeSherlockBundle\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
         "contao-manager-plugin": "ContaoIsotopeSherlockBundle\\ContaoManager\\Plugin"
+    },
+    "config": {
+        "allow-plugins": {
+            "contao-components/installer": false,
+            "contao/manager-plugin": false,
+            "php-http/discovery": false
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
     }
 }

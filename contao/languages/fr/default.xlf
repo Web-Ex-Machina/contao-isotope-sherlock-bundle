@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.1">
+  <file datatype="php" original="contao/languages/en/default.php" source-language="en" target-language="fr">
+    <body>
+      <trans-unit id="MODEL.tl_iso_payment.sherlock.0">
+        <source>Sherlock's (LCL)</source>
+        <target>Sherlock's (LCL)</target>
+      </trans-unit>
+      <trans-unit id="MODEL.tl_iso_payment.sherlock.1">
+        <source>LCL Sherlock's Paypage POST, with automatic response.</source>
+        <target>Sherlock's de LCL (Paypage POST), avec réponse automatique.</target>
+      </trans-unit>
+      <trans-unit id="WEM.isotopeSherlock.missingCredentials">
+        <source>This payment method is not configured.</source>
+        <target>Ce moyen de paiement n'est pas configuré.</target>
+      </trans-unit>
+      <trans-unit id="WEM.isotopeSherlock.unsupportedCurrency">
+        <source>This currency is not supported by Sherlock's.</source>
+        <target>Cette devise n'est pas acceptée par Sherlock's.</target>
+      </trans-unit>
+      <trans-unit id="WEM.isotopeSherlock.invalidRequest">
+        <source>The payment request could not be created.</source>
+        <target>La demande de paiement n'a pas pu être créée.</target>
+      </trans-unit>
+      <trans-unit id="WEM.isotopeSherlock.testMode">
+        <source>Test mode: no real payment will be made.</source>
+        <target>Mode test : aucun paiement réel ne sera effectué.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
