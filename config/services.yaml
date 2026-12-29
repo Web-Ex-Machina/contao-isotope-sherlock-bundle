@@ -1,0 +1,11 @@
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+
+    ContaoIsotopeSherlockBundle\:
+        resource: '../src/'
+        exclude:
+            - '../src/ContaoIsotopeSherlockBundle.php'
+            - '../src/ContaoManager/'
+            - '../src/Sherlock/'

@@ -9,9 +9,12 @@ use Contao\ManagerPlugin\Bundle\BundlePluginInterface;
 use Contao\ManagerPlugin\Bundle\Config\BundleConfig;
 use Contao\ManagerPlugin\Bundle\Parser\ParserInterface;
 use Contao\ManagerPlugin\Routing\RoutingPluginInterface;
+use ContaoIsotopeSherlockBundle\ContaoIsotopeSherlockBundle;
+use Isotope\CoreBundle\IsotopeBundle;
+use Plenta\ContaoEncryptionBundle\PlentaContaoEncryptionBundle;
 use Symfony\Component\Config\Loader\LoaderResolverInterface;
 use Symfony\Component\HttpKernel\KernelInterface;
-use ContaoIsotopeSherlockBundle\ContaoIsotopeSherlockBundle;
+use Symfony\Component\Routing\RouteCollection;
 
 /**
  * Plugin for the Contao Manager.
@@ -20,29 +23,24 @@ use ContaoIsotopeSherlockBundle\ContaoIsotopeSherlockBundle;
  */
 class Plugin implements BundlePluginInterface, RoutingPluginInterface
 {
-    /**
-     * {@inheritdoc}
-     */
-    public function getBundles(ParserInterface $parser)
+    public function getBundles(ParserInterface $parser): array
     {
         return [
             BundleConfig::create(ContaoIsotopeSherlockBundle::class)
                 ->setLoadAfter([
                     ContaoCoreBundle::class,
-                    'isotope',
+                    IsotopeBundle::class,
+                    PlentaContaoEncryptionBundle::class,
                 ])
                 ->setReplace(['isotope-sherlock']),
         ];
     }
 
-    /**
-     * {@inheritdoc}
-     */
-    public function getRouteCollection(LoaderResolverInterface $resolver, KernelInterface $kernel)
+    public function getRouteCollection(LoaderResolverInterface $resolver, KernelInterface $kernel): RouteCollection|null
     {
         return $resolver
-            ->resolve(__DIR__.'/../Resources/config/routes.yml')
-            ->load(__DIR__.'/../Resources/config/routes.yml')
+            ->resolve(__DIR__.'/../Controller', 'attribute')
+            ?->load(__DIR__.'/../Controller', 'attribute')
         ;
     }
 }

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.1">
+  <file datatype="php" original="contao/languages/en/tl_iso_payment.php" source-language="en">
+    <body>
+      <trans-unit id="tl_iso_payment.sherlock_legend">
+        <source>Sherlock's settings (production)</source>
+      </trans-unit>
+      <trans-unit id="tl_iso_payment.sherlock_test_legend">
+        <source>Sherlock's test settings</source>
+      </trans-unit>
+      <trans-unit id="tl_iso_payment.sherlock_merchant_id.0">
+        <source>Merchant ID</source>
+      </trans-unit>
+      <trans-unit id="tl_iso_payment.sherlock_merchant_id.1">
+        <source>Production merchant ID provided by LCL.</source>
+      </trans-unit>
+      <trans-unit id="tl_iso_payment.sherlock_key_secret.0">
+        <source>Secret key</source>
+      </trans-unit>
+      <trans-unit id="tl_iso_payment.sherlock_key_secret.1">
+        <source>Production secret key provided by LCL. Stored encrypted.</source>
+      </trans-unit>
+      <trans-unit id="tl_iso_payment.sherlock_key_version.0">
+        <source>Key version</source>
+      </trans-unit>
+      <trans-unit id="tl_iso_payment.sherlock_key_version.1">
+        <source>Version of the secret key (1 by default).</source>
+      </trans-unit>
+      <trans-unit id="tl_iso_payment.sherlock_transaction_reference.0">
+        <source>Send the transaction reference</source>
+      </trans-unit>
+      <trans-unit id="tl_iso_payment.sherlock_transaction_reference.1">
+        <source>Only if your LCL contract includes the transactionReference option.</source>
+      </trans-unit>
+      <trans-unit id="tl_iso_payment.sherlock_test_merchant_id.0">
+        <source>Test merchant ID</source>
+      </trans-unit>
+      <trans-unit id="tl_iso_payment.sherlock_test_merchant_id.1">
+        <source>Used in debug mode. Leave empty to use Sherlock's public simulation shop: orders are then never marked as paid.</source>
+      </trans-unit>
+      <trans-unit id="tl_iso_payment.sherlock_test_key_secret.0">
+        <source>Test secret key</source>
+      </trans-unit>
+      <trans-unit id="tl_iso_payment.sherlock_test_key_secret.1">
+        <source>Test secret key provided by LCL. Stored encrypted.</source>
+      </trans-unit>
+      <trans-unit id="tl_iso_payment.sherlock_test_key_version.0">
+        <source>Test key version</source>
+      </trans-unit>
+      <trans-unit id="tl_iso_payment.sherlock_test_key_version.1">
+        <source>Version of the test secret key (1 by default).</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
