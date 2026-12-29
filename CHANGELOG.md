@@ -1,7 +1,7 @@
 # CHANGELOG
 Main changes and versions about Isotope Sherlock bundle
 
-## 2.0.0 - unreleased
+## 2.0.0 - 2026-12-29
 Requires Contao 5.7, Isotope 3 and PHP 8.3. Use 1.x for older sites.
 
 ### Security
